@@ -121,6 +121,7 @@
     <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=framer&size=96" width="40"><br>Framer</td>
     <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=shopify&size=96" width="40"><br>Shopify</td>
     <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=webflow&size=96" width="40"><br>Webflow</td>
+   </tr>
     <td></td>
     <td></td>
     <td></td>
