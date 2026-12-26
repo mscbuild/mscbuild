@@ -122,12 +122,12 @@
     <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=shopify&size=96" width="40"><br>Shopify</td>
     <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=webflow&size=96" width="40"><br>Webflow</td>
     <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=claude&size=96" width="40"><br>Claude</td>
-   </tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
  
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    </tr>
 </table>
   
 
