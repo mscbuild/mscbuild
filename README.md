@@ -118,6 +118,9 @@
   <tr>
     <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=php&size=96" width="40"><br>PHP</td>
     <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mocha/mocha-original.svg" width="40"><br>Mocha</td>
+    <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=framer&size=96" width="40"><br>Framer</td>
+    <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=shopify&size=96" width="40"><br>Shopify</td>
+    <td align="center"><img src="https://www.readmecodegen.com/api/social-icon?name=webflow&size=96" width="40"><br>Webflow</td>
     <td></td>
     <td></td>
     <td></td>
